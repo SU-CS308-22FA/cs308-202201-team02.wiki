@@ -7,13 +7,12 @@ Beyza:
 
 **Uploading a video:**
 
-![sequenceDiagram-uploadVideo-beyza](https://user-images.githubusercontent.com/70449529/203490856-0af9474e-496c-4ad0-a2e8-9b76df57c45f.png)
+![sequenceDiagram-uploadVideo-beyza](https://user-images.githubusercontent.com/70449529/203495464-06ef99ae-1837-438a-a37f-1b2ea4b61bfa.png)
 
 
 **Streaming a Video:**
 
-![sequenceDiagram-streamVideo-beyza](https://user-images.githubusercontent.com/70449529/203490842-66b8c630-bcf2-40a8-be86-2a63e12cee6e.png)
-
+![sequenceDiagram-streamVideo-beyza](https://user-images.githubusercontent.com/70449529/203495496-e6773775-e995-458a-a0d2-115e73b5e0bb.png)
 
 Bengisu:
 
