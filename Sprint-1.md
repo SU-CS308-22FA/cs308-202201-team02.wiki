@@ -24,21 +24,21 @@ Beyza:
 
 Bengisu:
 
-**Request Help**
+**Request Help:**
 
 ![help-Page-1 drawio](https://user-images.githubusercontent.com/91628267/203503710-79a080b0-202b-4337-b7e7-1d06668ea4de.png)
 
-**Add and Update Phone**
+**Add and Update Phone:**
 
 ![phonesequencediagram](https://user-images.githubusercontent.com/91628267/203503767-667af50a-fea3-474e-a302-d176430fd1fa.png)
 
 Kaan:
 
-**Information Page**
+**Information Page:**
 
 ![Information_UML drawio](https://user-images.githubusercontent.com/80110515/203530914-4a3ffb0d-3249-46a3-82ac-25bb051b857a.png)
 
 
-**Information Table Update**
+**Information Table Update:**
 
 ![InformationTableUpdate drawio](https://user-images.githubusercontent.com/80110515/203530992-ecbafce6-f9d7-41b4-bf5b-0c02cd9daf41.png)
