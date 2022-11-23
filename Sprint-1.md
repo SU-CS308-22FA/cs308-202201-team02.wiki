@@ -1,6 +1,5 @@
 Use case diagram:
 
-![Use case diagram](https://user-images.githubusercontent.com/94864225/203494790-41ca0db4-2da8-4ecf-93ad-45bf8a928369.png)
 
 Büşra:
 
