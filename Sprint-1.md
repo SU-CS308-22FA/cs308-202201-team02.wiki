@@ -1,4 +1,4 @@
-Use case diagram:
+**Use case diagram**:
 
 ![Use case diagram](https://user-images.githubusercontent.com/94864225/203502512-dd472146-7cbc-4835-99b9-644f0f371deb.png)
 
