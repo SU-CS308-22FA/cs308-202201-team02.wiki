@@ -35,6 +35,7 @@ Bengisu:
 
 
 Kaan:
+
 **Information Page**
 ![Information_UML drawio](https://user-images.githubusercontent.com/80110515/203530914-4a3ffb0d-3249-46a3-82ac-25bb051b857a.png)
 
