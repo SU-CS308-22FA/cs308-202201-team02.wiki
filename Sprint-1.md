@@ -3,10 +3,13 @@ Use case diagram:
 ![Use case diagram](https://user-images.githubusercontent.com/94864225/203502512-dd472146-7cbc-4835-99b9-644f0f371deb.png)
 
 Büşra:
+
 **Login as Scout:**
+
 ![sequencediagramloginascout](https://user-images.githubusercontent.com/94864225/203504608-9e3deeca-6438-44db-9b54-54022444c20e.png)
 
 **Scout Biography:**
+
 ![sequencediagramscoutbiography](https://user-images.githubusercontent.com/94864225/203504638-d4e80ea0-971f-4627-881a-a958ae18e9bf.png)
 
 Beyza:
@@ -25,7 +28,7 @@ Bengisu:
 
 ![help-Page-1 drawio](https://user-images.githubusercontent.com/91628267/203503710-79a080b0-202b-4337-b7e7-1d06668ea4de.png)
 
-** Add and Update Phone **
+**Add and Update Phone**
 
 ![phonesequencediagram](https://user-images.githubusercontent.com/91628267/203503767-667af50a-fea3-474e-a302-d176430fd1fa.png)
 
