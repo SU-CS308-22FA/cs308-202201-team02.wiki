@@ -1,6 +1,6 @@
 Use case diagram:
 
-[use.case.diagram.pdf](https://github.com/SU-CS308-22FA/cs308-202201-team02/files/10073536/use.case.diagram.pdf)
+![Use case diagram](https://user-images.githubusercontent.com/94864225/203494790-41ca0db4-2da8-4ecf-93ad-45bf8a928369.png)
 
 Büşra:
 
