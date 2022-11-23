@@ -16,4 +16,12 @@ Beyza:
 
 Bengisu:
 
+***Request Help***
+![help-Page-1 drawio](https://user-images.githubusercontent.com/91628267/203503710-79a080b0-202b-4337-b7e7-1d06668ea4de.png)
+
+*** Add and Update Phone ***
+![phonesequencediagram](https://user-images.githubusercontent.com/91628267/203503767-667af50a-fea3-474e-a302-d176430fd1fa.png)
+
+
+
 Kaan:
